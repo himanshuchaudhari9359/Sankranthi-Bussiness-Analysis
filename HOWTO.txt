@@ -1,0 +1,26 @@
+## Step 1: Get a free Gemini API key
+
+1. Open https://aistudio.google.com/apikey
+2. Sign in with your Google account.
+3. Click **Create API key** and copy it.
+
+## Step 2: Setup python vistual env
+1. Create a new directory Prompt_auto
+2. copy requirements.txt to folder Prompt_auto
+3. cd Prompt_auto
+4. python -m venv venv
+5. 
+#    Windows (PowerShell):
+venv\Scripts\Activate.ps1
+#    Windows (cmd):
+venv\Scripts\activate.bat
+6. pip install -r requirements.txt
+
+## Step 3: Code and execute
+1. copy simple_prompt.py file to Prompt_auto
+2. update the API_key
+3. run the code
+python ./simple_prompt.py
+4. should provide the response
+
+

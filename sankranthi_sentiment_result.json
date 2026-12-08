@@ -1,0 +1,142 @@
+{
+    "festival": "Sankranthi",
+    "states_covered": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka"
+    ],
+    "business_regions": {
+        "Andhra Pradesh": [
+            {
+                "region": "Godavari Districts (East and West)",
+                "relevance": "Known as the rice bowl of Andhra Pradesh; crucial for paddy harvesting and rural economic liquidity during Sankranthi."
+            },
+            {
+                "region": "Krishna-Guntur Delta",
+                "relevance": "Major hub for agricultural trade, commercial retail surges, and traditional festival consumer spending."
+            },
+            {
+                "region": "Rayalaseema Region (Kurnool, Anantapur)",
+                "relevance": "Important for horticulture, groundnut harvest, and regional cultural celebrations like cattle shows."
+            },
+            {
+                "region": "Vijayawada-Visakhapatnam Urban Corridor",
+                "relevance": "Key drivers for urban retail, consumer electronics, apparel trade, and transport sector revenue spikes during holiday travel."
+            }
+        ],
+        "Telangana": [
+            {
+                "region": "Karimnagar",
+                "relevance": "Major paddy cultivation and harvesting hub contributing to seasonal agrarian income."
+            },
+            {
+                "region": "Nizamabad",
+                "relevance": "Significant for turmeric, sugarcane, and paddy yields coinciding with the harvest season."
+            },
+            {
+                "region": "Warangal",
+                "relevance": "Key commercial agricultural market center and textile retail hub for festival shopping."
+            },
+            {
+                "region": "Hyderabad Metropolitan Region",
+                "relevance": "Major driver of corporate gifting, e-commerce logistics, high-end retail, and mass outmigration for festival travel."
+            }
+        ],
+        "Tamil Nadu": [
+            {
+                "region": "Thanjavur (Cauvery Delta)",
+                "relevance": "The granary of Tamil Nadu, central to the celebration of Pongal and paddy harvest monitoring."
+            },
+            {
+                "region": "Madurai",
+                "relevance": "Epicenter of cultural and traditional Jallikattu events, driving tourism, hospitality, and retail markets."
+            },
+            {
+                "region": "Coimbatore",
+                "relevance": "Major industrial and textile hub experiencing high apparel and consumer goods demand for the festival."
+            },
+            {
+                "region": "Chennai Metropolitan Area",
+                "relevance": "Huge consumer market, transport nexus, and media hub driving retail and entertainment business sentiment."
+            }
+        ],
+        "Kerala": [
+            {
+                "region": "Palakkad",
+                "relevance": "The rice bowl of Kerala, observing regional harvest celebrations (Makaravilakku/Peringode) coinciding with the period."
+            },
+            {
+                "region": "Kochi",
+                "relevance": "Commercial and maritime hub driving retail trade, tourism, and consumer durables demand."
+            },
+            {
+                "region": "Thiruvananthapuram",
+                "relevance": "Administrative center influencing tourism initiatives around Sabarimala pilgrimage and Makaravilakku festival season."
+            },
+            {
+                "region": "Thrissur",
+                "relevance": "Financial and gold retail hub benefiting from seasonal consumer spending trends."
+            }
+        ],
+        "Karnataka": [
+            {
+                "region": "Mandya",
+                "relevance": "Key sugarcane and paddy belt crucial for Sankranthi agrarian celebrations and jaggery markets."
+            },
+            {
+                "region": "Belagavi",
+                "relevance": "Major agricultural and industrial hub celebrating Suggi Habba with significant regional trade."
+            },
+            {
+                "region": "Mysuru",
+                "relevance": "Cultural capital hosting traditional festivities, boosting tourism, handicraft sales, and local commerce."
+            },
+            {
+                "region": "Bengaluru Urban",
+                "relevance": "Major economic engine driving corporate bonuses, e-commerce, retail surge, and massive outward transit toward rural districts."
+            }
+        ]
+    },
+    "sentiment_sources": [
+        {
+            "url_or_domain": "agricoop.nic.in",
+            "region_or_state": "All States",
+            "data_type": "Government agricultural statistics",
+            "notes": "Provides official crop acreage and yield estimates for the Rabi season."
+        },
+        {
+            "url_or_domain": "enam.gov.in",
+            "region_or_state": "All States",
+            "data_type": "Agricultural market portal",
+            "notes": "Tracks real-time wholesale commodity prices and market arrivals across mandis."
+        },
+        {
+            "url_or_domain": "thehindu.com",
+            "region_or_state": "South India",
+            "data_type": "Business newspaper",
+            "notes": "Offers editorial and ground reporting on rural consumer sentiment and festival economics."
+        },
+        {
+            "url_or_domain": "karnataka.gov.in",
+            "region_or_state": "Karnataka",
+            "data_type": "State tourism and agriculture portals",
+            "notes": "Publishes updates regarding regional harvest festivals and tourism initiatives."
+        },
+        {
+            "url_or_domain": "ap.gov.in",
+            "region_or_state": "Andhra Pradesh",
+            "data_type": "State government portal",
+            "notes": "Information on agricultural welfare schemes and rural transport arrangements during Sankranthi."
+        }
+    ],
+    "consolidated_sentiment": {
+        "cultural": "Cultural sentiment remains exceptionally high across all five states, driven by traditional family reunions, ancestral worship, and regional harvest thanksgiving rituals such as Bhogi, Surya Pongal, Maattu Pongal, and Suggi Habba. Community bonding, traditional attire purchases, and kite flying traditions generate strong social cohesion and enthusiasm.",
+        "harvesting": "Harvesting sentiment is generally positive across major river basins and delta regions where paddy, sugarcane, and pulses are reaped. Farmers display cautious optimism depending on seasonal water availability and recent weather patterns, though localized rainfall anomalies or pest concerns require monitoring.",
+        "business": "Business sentiment is robust, characterized by a seasonal surge in retail sales, apparel, consumer electronics, gold, fast-moving consumer goods, and transport services. Urban-to-rural migration injects significant liquidity into local agrarian economies, though inflation pressures remain a moderating factor for discretionary spending.",
+        "inter_state_comparison": "Andhra Pradesh and Telangana exhibit high rural liquidity tied directly to paddy yields and massive festive travel. Tamil Nadu shows intense cultural and retail engagement centered around Pongal and associated livestock festivities. Karnataka balances urban corporate spending in Bengaluru with traditional agrarian celebrations in the districts. Kerala experiences a distinct economic overlap between the tail end of the Sabarimala pilgrimage season and Makaravilakku observations.",
+        "opportunities_risks": "Opportunities include strong demand in rural retail, supply chain optimization for perishable goods, and tourism promotion centered around authentic cultural events. Risks involve potential supply chain bottlenecks during peak travel days, price volatility in agricultural commodities, and weather uncertainties impacting final crop realizations."
+    },
+    "confidence_notes": "Sentiment analysis is based on historical seasonal patterns and general macroeconomic indicators rather than real-time polling data. Actual outcomes may vary based on localized weather events and short-term market fluctuations."
+}
